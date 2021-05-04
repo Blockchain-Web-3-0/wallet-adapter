@@ -1,5 +1,5 @@
 {
-  "name": "@civic/solana-walletconnect-provider",
+  "name": "@solana/walletconnect",
   "version": "1.0.0",
   "description": "Solana wallet-connect RPC methods",
   "main": "dist/index",
@@ -7,7 +7,7 @@
   "author": "Kevin Colgan",
   "license": "MIT",
   "scripts": {
-    "build": "yarn run clean && yarn run compile",
+    "build": "node init && yarn run clean && yarn run compile",
     "clean": "rimraf -rf ./dist",
     "compile": "tsc -p tsconfig.json",
     "prepublishOnly": "yarn run build",

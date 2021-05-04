@@ -12,3 +12,4 @@ yarn-error.log*
 *.css
 *.css.map
 *.history
+config.bat

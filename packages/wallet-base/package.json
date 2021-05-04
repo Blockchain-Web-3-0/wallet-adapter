@@ -7,8 +7,8 @@
     "typescript": "^4.1.3"
   },
   "scripts": {
-    "build": "tsc",
-    "start": "npm-run-all --parallel watch watch-css watch-css-src",
+    "build": "node init && tsc",
+    "start": "node init && npm-run-all --parallel watch watch-css watch-css-src",
     "watch-css": "less-watch-compiler src/ dist/lib/",
     "watch-css-src": "less-watch-compiler src/ src/",
     "watch": "tsc --watch",
